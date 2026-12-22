@@ -4,6 +4,8 @@ __pycache__/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+.coverage
+htmlcov/
 
 # Virtual environments and local secrets
 .venv/
@@ -12,10 +14,14 @@ env/
 .env
 .env.*
 !.env.example
+*.secret
+*.credentials
+credentials.json
+secrets.json
 *.pem
 *.key
 
-# Generated report exports (the export feature creates these locally)
+# Generated report exports
 reports/exports/
 
 # Editor and OS files
