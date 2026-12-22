@@ -1,0 +1,16 @@
+id,name,category,unit,price,quantity,reorder,expiry,supplier_id
+RIC01,Rice,Grains,kg,2.49,60,15,2027-02-20,SUP01
+APP02,Apples,Fruits,kg,3.20,30,10,2026-12-25,SUP05
+BAN03,Bananas,Fruits,kg,1.80,22,8,2027-01-21,SUP05
+CAR04,Carrots,Vegetables,kg,1.45,18,7,2026-12-30,SUP01
+SPI05,Spinach,Vegetables,packet,2.10,6,8,2026-12-24,SUP01
+MIL06,Milk,Dairy,litre,2.75,25,10,2026-12-28,SUP02
+YOG07,Yogurt,Dairy,packet,1.60,12,5,2027-01-11,SUP02
+CHE08,Cheddar,Dairy,kg,8.40,9,4,2027-01-02,SUP02
+PAS09,Pasta,Packaged Foods,packet,1.25,45,12,2027-03-22,SUP03
+TOM10,Tomato Sauce,Packaged Foods,jar,2.35,20,8,2027-04-01,SUP03
+OAT11,Oats,Packaged Foods,packet,3.15,16,6,2027-04-21,SUP03
+TEA12,Tea,Packaged Foods,box,4.50,4,6,2027-06-20,SUP03
+DIS13,Dish Soap,Household Essentials,bottle,3.80,14,5,,SUP04
+PAP14,Paper Towels,Household Essentials,roll,2.20,35,10,,SUP04
+OLI15,Olive Oil,Packaged Foods,litre,9.90,7,4,2027-08-19,SUP03
